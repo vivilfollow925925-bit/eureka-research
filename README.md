@@ -62,11 +62,11 @@ Under a squared-distance bound, the last squared-gradient exponents are $2\beta$
 
 ## [The price of missing the initial gap in gradient descent with norm feedback](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback)
 
-只根据报出的坡度大小选择步长时，初始高度差知道得有多准，会改变最坏代价。本文还给出私下随机停止的期望保证。
+只看报出的坡度大小时，初始高度差知道得有多准，会改变最坏代价。第二版还给出私下随机停止的精确期望界和小误差下的确定性常数。
 
-Under relative error approaching one and a sufficiently long horizon, the deterministic minimax leading term quantifies the price of initial scale uncertainty. Nine Lean modules check finite upper estimates and parts of the lower constructions. The complete asymptotic argument is in the paper.
+The paper gives the exact minimax expectation for private stopping at every horizon. It also quantifies the deterministic cost of missing the initial gap at both ends of the relative error range. Fifteen Lean modules audit 92 declarations. The full lower constructions and limit arguments rely on the written proofs.
 
-[Paper](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v1.0.0/paper/norm-feedback.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/commit/82122d275267d29330c338f5dc50bd50cb836a46)
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v2.0.0/paper/norm-feedback.pdf) · [Release v2.0.0](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/releases/tag/v2.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v2.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/commit/9f16fc44c60a717d362718b37c8e3cf529e75c9d)
 
 ## Research status
 
