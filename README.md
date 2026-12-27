@@ -52,6 +52,14 @@ Joint bounds for continuous templates, vertices and exact optimizers, with an ex
 
 [Paper](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.1/paper/moduli.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/commit/c28c468c5136a680e39722d86319bec226ddea0d)
 
+## [When does feedback help gradient descent with relative errors?](https://github.com/vivilfollow925925-bit/relative-error-feedback)
+
+起点条件完全相同，边走边调步长能改善末次真实梯度平方的收敛指数，目标函数值的指数保持不变。
+
+Under a squared-distance bound, the last squared-gradient exponents are $2\beta$ and $1+\beta$ for prescribed and feedback steps, where $\beta=\sqrt{1-\delta^2}$. Lean 4 verifies the interpolation upper estimate. The complete comparison uses mathematical proofs and finite tests.
+
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v1.0.0/paper/feedback.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-feedback/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-feedback/commit/b4aecce2df71b87e3d4573883c23ee3bac28d940)
+
 ## Research status
 
 These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
