@@ -76,6 +76,14 @@ For a fixed positive relative error and $m$ possible lists with a horizon and le
 
 [Paper](https://github.com/vivilfollow925925-bit/relative-error-randomness/blob/v1.0.0/paper/randomness.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-randomness/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-randomness/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-randomness/commit/5b65efff62c9aa35e39abaf3a9ece9278737a89b)
 
+## [When do two step lengths beat one in inexact gradient descent?](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps)
+
+只看报告模长、已知初始目标差距，两边都可以停。当相对误差上限超过约 13.968% 时，交替两种步长可以严格改善整个单步长类的最优渐近常数。
+
+We determine the exact leading constant for deterministic rules using at most one positive length per history. For a length budget equal to the horizon, an explicit pair attains the general lower bound through 15.3% error. Lean checks include two rational pair bounds and a finite threshold argument.
+
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/blob/v1.0.0/paper/alternating.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/commit/dcca65fd9314d0ba4a5152484b1f4113359913d6)
+
 ## Research status
 
 These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
