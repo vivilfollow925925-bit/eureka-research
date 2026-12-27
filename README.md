@@ -68,6 +68,14 @@ The paper gives the exact minimax expectation for private stopping at every hori
 
 [Paper](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v2.0.0/paper/norm-feedback.pdf) · [Release v2.0.0](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/releases/tag/v2.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/blob/v2.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-norm-feedback/commit/9f16fc44c60a717d362718b37c8e3cf529e75c9d)
 
+## [How much randomness does inexact gradient descent need?](https://github.com/vivilfollow925925-bit/relative-error-randomness)
+
+提前私下抽一张步长表，多少张才够用？本文给出选择数量、平均随机位数与最坏保证之间的关系。单步不超过 1 时，还能计算一个给定概率分布能达到的最优量级。
+
+For a fixed positive relative error and $m$ possible lists with a horizon and length budget of $n$, the normalized last squared gradient has minimax order $n^{-\beta}m^{-(1-\beta)}$ for $m\le n$, where $\beta=\sqrt{1-\delta^2}$. A common objective suffices for each law. Lean verifies the support upper bound and parts of the lower arguments. Four finite examples have exact primal and dual checks.
+
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-randomness/blob/v1.0.0/paper/randomness.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-randomness/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-randomness/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-randomness/commit/5b65efff62c9aa35e39abaf3a9ece9278737a89b)
+
 ## Research status
 
 These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
