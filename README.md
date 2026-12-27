@@ -54,11 +54,11 @@ Joint bounds for continuous templates, vertices and exact optimizers, with an ex
 
 ## [When does feedback help gradient descent with relative errors?](https://github.com/vivilfollow925925-bit/relative-error-feedback)
 
-起点条件完全相同，边走边调步长能改善末次真实梯度平方的收敛指数，目标函数值的指数保持不变。
+固定起点条件，边走边调步长能改善末次真实梯度平方的收敛指数。第二版合并前两篇优化稿，并给出误差和初始条件同时变化时的界。
 
-Under a squared-distance bound, the last squared-gradient exponents are $2\beta$ and $1+\beta$ for prescribed and feedback steps, where $\beta=\sqrt{1-\delta^2}$. Lean 4 verifies the interpolation upper estimate. The complete comparison uses mathematical proofs and finite tests.
+Under a squared-distance bound, the last squared-gradient exponents are $2\beta$ and $1+\beta$ for prescribed and feedback steps, where $\beta=\sqrt{1-\delta^2}$. For a total length limit the estimates for prescribed and private lists are uniform in the error level. Lean checks two upper estimates and selected conditional steps of the lower bounds. The full proofs are in the paper.
 
-[Paper](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v1.0.0/paper/feedback.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-feedback/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-feedback/commit/b4aecce2df71b87e3d4573883c23ee3bac28d940)
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v2.0.0/paper/feedback.pdf) · [Release v2.0.0](https://github.com/vivilfollow925925-bit/relative-error-feedback/releases/tag/v2.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-feedback/blob/v2.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-feedback/commit/3240299b4853c5e43c7308acf0303eff990e0cc0)
 
 ## Research status
 
