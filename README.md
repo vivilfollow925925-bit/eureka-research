@@ -36,6 +36,22 @@ Matched point and confidence profiles for unknown moments, scales and contaminat
 
 [Paper](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/paper/inference.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/commit/952a73fe240e7e91a24d4a770a6a0bc62e09d454)
 
+## [Sharp Wasserstein stability for Samuels' lower tail inequality](https://github.com/vivilfollow925925-bit/samuels-stability)
+
+等均值、余量不小于共同均值时求出最佳全局常数，并算出正均值下每个最优分支的局部斜率。
+
+A sharp global transport bound at equal means, its crossover and local slopes for arbitrary positive parameters. Mathematical analysis, exact convolution, symbolic differentiation and rational tests.
+
+[Paper](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.0/paper/stability.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/samuels-stability/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-stability/commit/dd98308492c239c515e8225c7336303b28a91d2a)
+
+## [Three stability moduli for Samuels' inequality](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli)
+
+比较分布接近三类目标的程度，刻画维数、概率差和余量共同变化时的临界现象。
+
+Joint bounds for continuous templates, vertices and exact optimizers, with an explicit transition at relative slack one half. Mathematical analysis, an independent derivation of the absolute constants, and rational and symbolic checks.
+
+[Paper](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.0/paper/moduli.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/commit/1a3b8d5c75e24ca8a18784dc19f2988846403ef0)
+
 ## Research status
 
 These are AI-assisted research drafts. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
