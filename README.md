@@ -20,6 +20,14 @@ For fixed positive relative error below one, the exponent is $\sqrt{1-\delta^2}$
 
 [Paper](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/paper/objective.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-objective/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-objective/commit/94859fdf0d4279e824508ebbaed1ca93e0cd604a)
 
+## [When does interaction help robust mean estimation from short messages?](https://github.com/vivilfollow925925-bit/robust-mean-short-messages)
+
+未知篡改预算时，两个批次的区间问卷已达到任意多轮的最优误差量级。论文还给出事先知道预算分档的精确收益。
+
+The price of adapting to message replacement depends on the alphabet, interval count and the number of budget hints. Mathematical upper and lower bounds, exact finite checks and one-batch simulations.
+
+[Paper](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/paper/messages.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/commit/21f62919766486c35a0c65831bea3a7a9531827c)
+
 ## Research status
 
 These are AI-assisted research drafts. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
