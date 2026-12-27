@@ -100,6 +100,14 @@ Minimax estimation of the positive mass of a binomial mixture under a conditiona
 
 [Paper](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/blob/v1.0.0/paper/occupancy.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/commit/36441033d610e416b8feed6ce583d4fbc9155e44)
 
+## [How many dimensions does slow inexact gradient descent need?](https://github.com/vivilfollow925925-bit/relative-error-dimension)
+
+固定维数时，单位步长的末次真实梯度平方恢复到反比量级。要维持与不限制维数时同阶的慢速，所需维数恰好是迭代次数的对数量级。
+
+For fixed positive relative error below one, attaining a constant fraction of the dimension-free worst-case rate with unit steps requires order log n dimensions. A matching example works against every prescribed list within the length budget. Lean checks cover the finite Gram matrix estimate.
+
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-dimension/blob/v1.0.0/paper/dimension.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-dimension/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-dimension/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-dimension/commit/ea85e319075f3b45813a8cb03471ad220afb1f09)
+
 ## Research status
 
 These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
