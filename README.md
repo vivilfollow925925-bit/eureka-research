@@ -10,15 +10,15 @@ Individual preprints, proofs and reproducibility files are archived in separate 
 
 The least exponent loss for prescribed schedules with a normalized length budget is $1-\sqrt{1-\delta^2}$. Lean 4 proof of the least loss exponent and separate mathematical proofs of the feedback extensions.
 
-[Paper](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.0/paper/last-gradient.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/commit/5579cb89b0b70fb92f63a03f2ad6af19aaec12e7)
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.1/paper/last-gradient.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/commit/4ecb21ad9f79e09fbaaff089535c47fa20c47b3d)
 
 ## [The sharp objective exponent for gradient descent with relative errors](https://github.com/vivilfollow925925-bit/relative-error-objective)
 
-衡量目标函数值时，即便自适应选择任意非负步长，固定的相对误差仍会造成最坏收敛指数损失。
+固定正相对误差下，仅靠选择非负步长不能恢复目标函数值的收敛指数。有总步长预算时，固定可逆的梯度变换就能造成这一损失。
 
-For fixed positive relative error below one, the exponent is $\sqrt{1-\delta^2}$, even for the best visited point. Lean 4 verifies the upper bound. The mathematical lower bounds include randomized feedback and unrestricted step lengths.
+For fixed positive relative error below one, the exponent is $\sqrt{1-\delta^2}$, even for the best visited point. Lean 4 verifies the constant-step upper bound and both pathwise budget bounds, including an invertible Lipschitz construction. The unrestricted lower bound has a mathematical proof.
 
-[Paper](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/paper/objective.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-objective/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-objective/commit/94859fdf0d4279e824508ebbaed1ca93e0cd604a)
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.1.0/paper/objective.pdf) · [Release v1.1.0](https://github.com/vivilfollow925925-bit/relative-error-objective/releases/tag/v1.1.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.1.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-objective/commit/b033a8d97db4f294e0dd792a481b08fe55397f88)
 
 ## [When does interaction help robust mean estimation from short messages?](https://github.com/vivilfollow925925-bit/robust-mean-short-messages)
 
@@ -26,7 +26,7 @@ For fixed positive relative error below one, the exponent is $\sqrt{1-\delta^2}$
 
 The price of adapting to message replacement depends on the alphabet, interval count and the number of budget hints. Mathematical upper and lower bounds, exact finite checks and one-batch simulations.
 
-[Paper](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/paper/messages.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/commit/21f62919766486c35a0c65831bea3a7a9531827c)
+[Paper](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.1/paper/messages.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/commit/c981468c8b4ef933d9f7b428328f0cb7a26f1f21)
 
 ## [What can targeted deletion hide? Adaptive mean inference with trusted data](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference)
 
@@ -34,7 +34,7 @@ The price of adapting to message replacement depends on the alphabet, interval c
 
 Matched point and confidence profiles for unknown moments, scales and contamination with trusted observations. Mathematical proofs, reference estimators and exact finite-sample arithmetic.
 
-[Paper](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/paper/inference.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/commit/952a73fe240e7e91a24d4a770a6a0bc62e09d454)
+[Paper](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.1/paper/inference.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/commit/76f4ea17090157cc6af7d363719c0b686679aa88)
 
 ## [Sharp Wasserstein stability for Samuels' lower tail inequality](https://github.com/vivilfollow925925-bit/samuels-stability)
 
@@ -42,7 +42,7 @@ Matched point and confidence profiles for unknown moments, scales and contaminat
 
 A sharp global transport bound at equal means, its crossover and local slopes for arbitrary positive parameters. Mathematical analysis, exact convolution, symbolic differentiation and rational tests.
 
-[Paper](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.0/paper/stability.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/samuels-stability/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-stability/commit/dd98308492c239c515e8225c7336303b28a91d2a)
+[Paper](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.1/paper/stability.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/samuels-stability/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-stability/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-stability/commit/0ef09f061a5e8157b71b3a3d4045fe61a74993b3)
 
 ## [Three stability moduli for Samuels' inequality](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli)
 
@@ -50,8 +50,8 @@ A sharp global transport bound at equal means, its crossover and local slopes fo
 
 Joint bounds for continuous templates, vertices and exact optimizers, with an explicit transition at relative slack one half. Mathematical analysis, an independent derivation of the absolute constants, and rational and symbolic checks.
 
-[Paper](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.0/paper/moduli.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/commit/1a3b8d5c75e24ca8a18784dc19f2988846403ef0)
+[Paper](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.1/paper/moduli.pdf) · [Release v1.0.1](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/releases/tag/v1.0.1) · [中文说明](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/blob/v1.0.1/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/samuels-uniform-moduli/commit/c28c468c5136a680e39722d86319bec226ddea0d)
 
 ## Research status
 
-These are AI-assisted research drafts. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
+These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
