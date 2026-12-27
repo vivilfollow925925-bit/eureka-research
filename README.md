@@ -84,6 +84,22 @@ We determine the exact leading constant for deterministic rules using at most on
 
 [Paper](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/blob/v1.0.0/paper/alternating.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-alternating-steps/commit/dcca65fd9314d0ba4a5152484b1f4113359913d6)
 
+## [How short can an honest confidence set be at a given observation law?](https://github.com/vivilfollow925925-bit/pointwise-robust-inference)
+
+在污染数据下研究总体均值的置信区间。要求对整个模型保证覆盖率，再问在某个观测分布下，区间还能有多短。常值样本有精确的有限样本公式。
+
+Pointwise width limits for honest mean inference under contamination, including exact diameter quantiles at constant inputs. The analytic results distinguish a preassigned center from one rule that works at all centers. Lean checks cover selected coverage and interval arguments.
+
+[Paper](https://github.com/vivilfollow925925-bit/pointwise-robust-inference/blob/v1.0.0/paper/pointwise.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/pointwise-robust-inference/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/pointwise-robust-inference/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/pointwise-robust-inference/commit/bacc42b0ca04de329527488f739b0e6ad78e5a3c)
+
+## [Occupancy from repeated surveys under heterogeneous detection](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys)
+
+从重复调查估计有鸟地点的比例，给出探测率很低时的误差界、每个更长预测期的联合保证，以及允许少数地点低于探测门槛时的精确识别结果。
+
+Minimax estimation of the positive mass of a binomial mixture under a conditional tail bound, with simultaneous extrapolation to every longer horizon. A separate threshold model yields sharp occupancy diameters. The illustration uses aggregate mallard counts. Lean checks cover selected finite-mixture and three-visit results.
+
+[Paper](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/blob/v1.0.0/paper/occupancy.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/occupancy-repeated-surveys/commit/36441033d610e416b8feed6ce583d4fbc9155e44)
+
 ## Research status
 
 These are research preprints. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
