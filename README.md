@@ -10,7 +10,15 @@ Individual preprints, proofs and reproducibility files are archived in separate 
 
 The least exponent loss for prescribed schedules with a normalized length budget is $1-\sqrt{1-\delta^2}$. Lean 4 proof of the least loss exponent and separate mathematical proofs of the feedback extensions.
 
-[Paper](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.0/paper/last-gradient.pdf) · [Version v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/tree/v1.0.0) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/commit/5579cb89b0b70fb92f63a03f2ad6af19aaec12e7)
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.0/paper/last-gradient.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-last-gradient/commit/5579cb89b0b70fb92f63a03f2ad6af19aaec12e7)
+
+## [The sharp objective exponent for gradient descent with relative errors](https://github.com/vivilfollow925925-bit/relative-error-objective)
+
+衡量目标函数值时，即便自适应选择任意非负步长，固定的相对误差仍会造成最坏收敛指数损失。
+
+For fixed positive relative error below one, the exponent is $\sqrt{1-\delta^2}$, even for the best visited point. Lean 4 verifies the upper bound. The mathematical lower bounds include randomized feedback and unrestricted step lengths.
+
+[Paper](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/paper/objective.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/relative-error-objective/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/relative-error-objective/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/relative-error-objective/commit/94859fdf0d4279e824508ebbaed1ca93e0cd604a)
 
 ## Research status
 
