@@ -28,6 +28,14 @@ The price of adapting to message replacement depends on the alphabet, interval c
 
 [Paper](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/paper/messages.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/robust-mean-short-messages/commit/21f62919766486c35a0c65831bea3a7a9531827c)
 
+## [What can targeted deletion hide? Adaptive mean inference with trusted data](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference)
+
+随机标记位置和看完数据再选位置，可能需要完全不同的置信区间宽度。
+
+Matched point and confidence profiles for unknown moments, scales and contamination with trusted observations. Mathematical proofs, reference estimators and exact finite-sample arithmetic.
+
+[Paper](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/paper/inference.pdf) · [Release v1.0.0](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/releases/tag/v1.0.0) · [中文说明](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/blob/v1.0.0/README.zh.md) · [Commit](https://github.com/vivilfollow925925-bit/adaptive-contamination-inference/commit/952a73fe240e7e91a24d4a770a6a0bc62e09d454)
+
 ## Research status
 
 These are AI-assisted research drafts. The repositories describe the precise scope of machine proofs, mathematical checks, and numerical tests separately. Public release dates document when a version was shared. They do not establish peer review or priority.
